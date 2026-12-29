@@ -5,8 +5,7 @@
 **Jeux indés & serveurs Minecraft** : on code en Rust, on bidouille, et on partage tout ça avec la communauté.
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 
 </div>
 
@@ -15,8 +14,7 @@
 ## 🧱 À propos
 
 - 🎮 Des jeux indés développés en **Rust**
-- ⛏️ Deux serveurs **Minecraft**
-- ⚙️ **Ferrum**, un serveur Minecraft 1.7.10 réécrit en Rust
+- ⛏️ Bientôt un nouveau serveur **Minecraft** : *ROCKNITE-STUDIO Survie Modée, Saison 1*
 
 ## 🚀 Nos jeux
 
@@ -37,7 +35,7 @@
 
 [![Discord](https://img.shields.io/badge/Discord-ROCKNITE--STUDIO-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.rocknite-studio.com)
 
-> 💬 Les news de **GRAVITAL**, **AwArena**, **Ferrum** et des serveurs Minecraft sont sur le Discord !
+> 💬 Les news de **GRAVITAL**, **AwArena** et du futur serveur Minecraft sont sur le Discord !
 
 ---
 
